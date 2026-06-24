@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: beige;
+  width: 600px;
+  height: 500px;
+}
+#parent-1 {
+}
